@@ -1,0 +1,28 @@
+# Aditya Prakash
+
+> AI Systems Engineer building 3D spatial computing platforms — Gaussian-splat digital twins, agentic AI automation, and full-stack systems with React, Next.js, TypeScript, Three.js, and Python. B.Tech ECE at IIIT Allahabad; IEEE MIGARS 2026 author.
+
+Aditya works at the intersection of AI, 3D graphics, and systems engineering — building platforms where machines can localize, query, and reason over real-world environments. The portfolio is an interactive 3D (WebGL) experience; the complete text content is mirrored in the files linked below for language models.
+
+## Key pages
+- [Portfolio home](https://aditya-prakash.vercel.app/): Interactive 3D portfolio with about, experience, projects, and skills.
+- [Full profile (Markdown)](https://aditya-prakash.vercel.app/llms-full.txt): Complete bio, work experience, and every project description in plain text.
+- [Résumé (PDF)](https://aditya-prakash.vercel.app/Resume_AdityaPrakash.pdf): Downloadable résumé.
+
+## Experience
+- AI Systems Engineer Intern, Yanah AI (Apr 2026–Present): Three.js + Vite 3D spatial computing platform integrating Gaussian Splats with GLB geometry; automated alignment/registration pipelines; room-aware spatial metadata for AI reasoning.
+- Agentic AI Automation Engineer, KodeKloud (Mar 2026–Apr 2026): End-to-end Slack analytics bot in n8n for natural-language BigQuery across 10+ tables; self-correcting Claude Sonnet agent with tool loop and multi-turn memory.
+
+## Selected projects
+- Verdex: AI-powered loan risk & fairness analysis platform (Next.js, Gemini AI, PostgreSQL/Supabase).
+- ConnectWave: WebRTC video conferencing with microservices, Redis, Docker, and features beyond Zoom/Meet.
+- Venus SAR Surface Characterization: IEEE MIGARS 2026 accepted paper on Niobe Planitia using NASA Magellan SAR data.
+
+## Profiles
+- [GitHub](https://github.com/ad8ya089)
+- [LinkedIn](https://www.linkedin.com/in/aditya-prakash)
+- [Codolio](https://codolio.com/profile/ad8ya089)
+
+## Contact
+- Email: adityaprakash240305@gmail.com
+- Location: Prayagraj, India

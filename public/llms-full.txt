@@ -1,0 +1,77 @@
+# Aditya Prakash — AI Systems Engineer
+
+> AI Systems Engineer building 3D spatial computing platforms — Gaussian-splat digital twins, agentic AI automation, and full-stack systems with React, Next.js, TypeScript, Three.js, and Python. B.Tech ECE at IIIT Allahabad; IEEE MIGARS 2026 author.
+
+- Name: Aditya Prakash
+- Role: AI Systems Engineer
+- Location: Prayagraj, India
+- Email: adityaprakash240305@gmail.com
+- Website: https://aditya-prakash.vercel.app
+- GitHub: https://github.com/ad8ya089
+- LinkedIn: https://www.linkedin.com/in/aditya-prakash
+- Codolio: https://codolio.com/profile/ad8ya089
+
+## About
+
+I build AI systems that perceive and reason about 3D space — from Gaussian-splat digital twins to agentic automation pipelines. Currently an AI Systems Engineer at Yanah AI, fusing Three.js, Gaussian Splatting, and LLM agents into spatial computing platforms, with a remote-sensing research paper accepted at IEEE MIGARS 2026.
+
+I work at the intersection of AI, 3D graphics, and systems engineering — building spatial computing platforms where machines can localize, query, and reason over real-world environments.
+
+At Yanah AI I build a Three.js + Vite platform that fuses Gaussian Splat scans with GLB geometry into AI-ready indoor digital twins, backed by automated alignment pipelines and room-aware spatial metadata.
+
+I like taking systems from raw data to something real and fast — an agentic BigQuery bot, a fairness-aware loan-risk engine, or a WebRTC platform that beats the incumbents on features.
+
+## Experience
+
+### AI Systems Engineer Intern — Yanah AI
+Apr 2026 — Present · San Diego, CA · Remote
+
+Building a 3D spatial computing platform that turns Gaussian-splat scans into AI-ready indoor digital twins.
+
+- Built a modular Three.js + Vite 3D spatial computing platform integrating Gaussian Splats with GLB scene geometry for AI-ready indoor digital twins.
+- Developed an automated alignment & registration pipeline that positions, scales, and orients splat scans within their rooms using geometric heuristics.
+- Built interactive tools for refinement, evaluation, and validation of registered scans.
+- Engineered room-aware spatial metadata, registration workflows, and debugging utilities so AI systems can reliably localize, query, and reason over structured 3D environments.
+
+### Agentic AI Automation Engineer — KodeKloud
+Mar 2026 — Apr 2026 · Singapore · Remote
+
+Shipped an end-to-end Slack analytics bot that lets anyone query BigQuery in plain English — zero SQL.
+
+- Built an end-to-end Slack analytics bot in n8n enabling natural-language querying of Google BigQuery across 10+ tables and 5 analytics domains.
+- Architected a self-correcting AI agent (Claude Sonnet) with a live BigQuery tool loop — writes SQL, validates results, and auto-retries up to 3×.
+- Added multi-turn memory via Google Sheets with follow-up intent classification.
+- Streamlined live schema injection from Google Drive, routing results through an LLM judge to a Chart.js HTML report or a threaded Slack reply.
+
+## Projects
+
+### Verdex (2025 · AI · FinTech)
+Explainable loan-risk scoring with a fairness layer. A 4-stage AI pipeline on Google Gemini that fuses rule-based logic with bounded AI adjustments (±15 pts) to produce 0–100 risk scores and 3-tier decisions in real time. A fairness layer scores applications across 4 demographic factors to flag discriminatory patterns, backed by a Supabase/PostgreSQL API with SHA-256 caching and full audit logging. Built with: Next.js, TypeScript, PostgreSQL, Gemini AI, Supabase.
+
+### ConnectWave (2025 · Real-time · Systems)
+A WebRTC platform that out-features Zoom & Meet. A 4-microservice video-conferencing app behind an Nginx load balancer with Redis pub/sub state sync, JWT + bcrypt auth, and async PostgreSQL writes. Adds TensorFlow.js background blur, Web Speech transcription with Claude Sonnet summarization, and Ambient Mode via Web Audio + canvas motion detection. Built with: React, Node.js, WebRTC, Socket.io, Redis, Docker.
+
+### Venus SAR Surface Characterization (2026 · Research · IEEE)
+Mapping Venus's geology from Magellan radar. Characterized the surface morphology of Niobe Planitia on Venus using a Normalized Difference Index (NDI) applied to NASA Magellan SAR radar backscatter, validated through GTDR slope correction and geological cross-referencing. Accepted at IEEE MIGARS 2026 (Geoscience and Remote Sensing Society). Built with: Remote Sensing, NDI, SAR, NASA Magellan.
+
+## Skills
+
+- Frontend: React · Next.js · Tailwind · Socket.io
+- Backend: Node.js · Express · Django · WebRTC
+- 3D & Graphics: Three.js · Gaussian Splatting · Unity · C#
+- AI & ML: TensorFlow · OpenCV · NumPy · Pandas
+- Data & DevOps: PostgreSQL · Redis · Docker · Nginx · GH Actions
+- Languages: C++ · Python · TypeScript · SQL
+
+## Education & credentials
+
+- B.Tech ECE — IIIT Allahabad (2023–27) · CGPA 8.75
+- IEEE MIGARS 2026 — accepted paper (Venus SAR)
+- Codeforces Specialist (1444) · LeetCode Knight (2018)
+- Flipkart Grid 7.0 Semifinalist · 1500+ problems solved
+
+## Contact
+
+- Email: adityaprakash240305@gmail.com
+- Location: Prayagraj, India
+- Résumé: /Resume_AdityaPrakash.pdf
