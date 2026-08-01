@@ -27,9 +27,9 @@ const jetbrains = JetBrains_Mono({
 });
 
 const TITLE =
-  "Aditya Prakash — AI Systems Engineer | 3D Spatial Computing, Three.js & AI";
+  "Aditya Prakash | AI Systems Engineer · 3D Spatial Computing";
 const DESCRIPTION =
-  "Aditya Prakash is an AI Systems Engineer building 3D spatial computing platforms — Gaussian-splat digital twins, agentic AI automation, and full-stack systems with React, Next.js, TypeScript, Three.js, and Python. B.Tech ECE at IIIT Allahabad; IEEE MIGARS 2026 author.";
+  "Aditya Prakash builds 3D spatial computing platforms and agentic AI systems with Three.js, Next.js, TypeScript, and Python. AI Systems Engineer at Yanah AI. B.Tech ECE at IIIT Allahabad. IEEE MIGARS 2026 author.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

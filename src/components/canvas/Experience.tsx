@@ -127,15 +127,13 @@ function ImpactPostSurge({
   useFrame(() => {
     const e = scrollState.impact;
     const surge = e * (1 - e) * 4; // peaks mid-blast, zero at rest
-    if (bloom.current) bloom.current.intensity = 0.95 + surge * 1.4;
-    // ChromaticAberration.offset may be a Vector2 or the raw [x,y] array
-    // depending on how the prop was supplied — mutate whichever it is.
+    if (bloom.current) bloom.current.intensity = 0.7 + surge * 1.1;
     const off = chroma.current?.offset as
       | THREE.Vector2
       | [number, number]
       | undefined;
     if (off) {
-      const o = 0.0004 + surge * 0.006;
+      const o = 0.0002 + surge * 0.005;
       if (Array.isArray(off)) {
         off[0] = o;
         off[1] = o;
@@ -155,22 +153,18 @@ export default function Experience() {
   return (
     <div className="fixed inset-0 z-0" aria-hidden>
       <Canvas
-        dpr={[1, 1.75]}
+        dpr={[1, 1.25]}
         gl={{
-          // The EffectComposer renders via its own targets — canvas MSAA
-          // would only burn memory without touching the composed output
+          // EffectComposer owns its own targets; canvas MSAA only burns GPU
           antialias: false,
           toneMapping: THREE.ACESFilmicToneMapping,
-          toneMappingExposure: 1.1,
+          toneMappingExposure: 1.05,
           powerPreference: "high-performance",
         }}
         camera={{ position: [0, 0.4, 10], fov: 45, near: 0.1, far: 400 }}
         onCreated={(state) => {
           state.scene.fog = new THREE.FogExp2("#0a0618", 0.0035);
-          // Handle for console debugging / tests
           (window as unknown as { __r3f: typeof state }).__r3f = state;
-          // Graceful recovery if the GPU drops the context (tab pressure,
-          // driver reset): one clean reload restores the scene.
           state.gl.domElement.addEventListener(
             "webglcontextlost",
             (e) => {
@@ -201,16 +195,16 @@ export default function Experience() {
           <ProjectOrbit />
           <SunImpact />
 
-          <EffectComposer multisampling={4}>
+          <EffectComposer multisampling={0} enableNormalPass={false}>
             <Bloom
               ref={bloomRef}
-              intensity={0.95}
-              luminanceThreshold={0.22}
-              luminanceSmoothing={0.9}
+              intensity={0.7}
+              luminanceThreshold={0.28}
+              luminanceSmoothing={0.85}
               mipmapBlur
             />
-            <ChromaticAberration ref={chromaRef} offset={[0.0004, 0.0004]} />
-            <Vignette eskil={false} offset={0.18} darkness={0.82} />
+            <ChromaticAberration ref={chromaRef} offset={[0.0002, 0.0002]} />
+            <Vignette eskil={false} offset={0.2} darkness={0.75} />
           </EffectComposer>
 
           <ImpactPostSurge bloom={bloomRef} chroma={chromaRef} />

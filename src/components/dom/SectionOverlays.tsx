@@ -60,7 +60,7 @@ function Kicker({ children }: { children: ReactNode }) {
 }
 
 const CONTACT_COPY =
-  "I'm currently open to new opportunities — full-time, contract, or just a good chat. Whether you have a project idea, a question, or you just want to say hi, my inbox is the best way to reach me.";
+  "Open to full-time roles, internships, and interesting collaborations. Email is the fastest way to reach me.";
 
 /* ------------------------------------------------------------------ */
 
@@ -131,29 +131,26 @@ export default function SectionOverlays() {
               "linear-gradient(150deg, rgba(14,20,42,0.94), rgba(6,8,20,0.94))",
             boxShadow:
               "0 0 40px rgba(5,8,20,0.7), 0 0 24px rgba(76,201,240,0.1), inset 0 1px 0 rgba(255,255,255,0.08)",
-            backdropFilter: "blur(18px)",
+            backdropFilter: "blur(8px)",
           }}
-          className="hud-corners ml-8 w-[470px] max-w-[calc(100vw-4rem)] rounded-2xl border border-hud/25 p-8 lg:ml-16"
+          className="hud-corners ml-8 w-[400px] max-w-[calc(100vw-4rem)] rounded-2xl border border-hud/25 p-6 lg:ml-16"
         >
           <Kicker>01 // About</Kicker>
-          <h2 className="mt-3 font-display text-[40px] font-bold leading-[1.05] text-star">
-            Full stack, fewer <span className="text-cyan">bottlenecks</span>
+          <h2 className="mt-2 font-display text-[32px] font-bold leading-[1.08] text-star">
+            AI + 3D, built <span className="text-cyan">end to end</span>
           </h2>
-          <p className="mt-5 text-[15px] leading-relaxed text-white/85">
+          <p className="mt-4 text-[14px] leading-relaxed text-white/85">
             {PROFILE.about.lead}
           </p>
-          <p className="mt-4 text-sm leading-relaxed text-white/75">
+          <p className="mt-3 text-[13px] leading-relaxed text-white/70">
             {PROFILE.about.p2}
           </p>
-          <p className="mt-4 text-sm leading-relaxed text-white/75">
-            {PROFILE.about.p3}
-          </p>
-          <div className="hud-line mt-6" />
-          <ul className="mt-5 space-y-2">
+          <div className="hud-line mt-5" />
+          <ul className="mt-4 space-y-1.5">
             {PROFILE.about.credentials.map((cred) => (
               <li
                 key={cred}
-                className="font-mono text-xs uppercase tracking-wide text-star/85"
+                className="font-mono text-[11px] uppercase tracking-wide text-star/80"
               >
                 <span className="text-cyan">▹</span> {cred}
               </li>
@@ -172,20 +169,20 @@ export default function SectionOverlays() {
               "linear-gradient(150deg, rgba(14,20,42,0.94), rgba(6,8,20,0.94))",
             boxShadow:
               "0 0 40px rgba(5,8,20,0.7), 0 0 24px rgba(76,201,240,0.1), inset 0 1px 0 rgba(255,255,255,0.08)",
-            backdropFilter: "blur(18px)",
+            backdropFilter: "blur(8px)",
           }}
-          className="hud-corners pointer-events-auto mr-8 w-[560px] max-w-[calc(100vw-4rem)] rounded-2xl border border-hud/25 p-8 lg:mr-24"
+          className="hud-corners pointer-events-auto mr-8 w-[480px] max-w-[calc(100vw-4rem)] rounded-2xl border border-hud/25 p-6 lg:mr-24"
         >
           <Kicker>02 // Where I&apos;ve worked</Kicker>
 
-          <div className="mt-4 flex gap-3">
+          <div className="mt-3 flex gap-2">
             {EXPERIENCE.map((j, i) => (
               <button
                 key={j.company}
                 type="button"
                 data-cursor="hover"
                 onClick={() => setActiveJob(i)}
-                className={`rounded-full border px-5 py-2 font-mono text-xs uppercase tracking-[0.14em] transition-colors ${
+                className={`rounded-full border px-4 py-1.5 font-mono text-[11px] uppercase tracking-[0.14em] transition-colors ${
                   i === activeJob
                     ? "border-cyan bg-cyan/15 text-cyan-bright shadow-[0_0_14px_rgba(76,201,240,0.25)]"
                     : "border-white/20 text-star/70 hover:border-white/40 hover:text-star"
@@ -196,17 +193,17 @@ export default function SectionOverlays() {
             ))}
           </div>
 
-          <h3 className="mt-5 font-display text-[22px] font-bold leading-snug text-white">
+          <h3 className="mt-4 font-display text-[20px] font-bold leading-snug text-white">
             {job.title} <span className="text-cyan">@ {job.company}</span>
           </h3>
-          <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-hud/90">
+          <p className="mt-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-hud/90">
             {job.range} · {job.location}
           </p>
-          <p className="mt-3 text-[15px] leading-relaxed text-white/85">
+          <p className="mt-2 text-[14px] leading-relaxed text-white/80">
             {job.blurb}
           </p>
 
-          <div className="hud-line mt-4" />
+          <div className="hud-line mt-3" />
 
           <ul
             key={activeJob}
@@ -215,12 +212,12 @@ export default function SectionOverlays() {
               scrollbarWidth: "thin",
               scrollbarColor: "rgba(76,201,240,0.35) transparent",
             }}
-            className="mt-4 max-h-[300px] space-y-3 overflow-y-auto pr-2"
+            className="mt-3 max-h-[220px] space-y-2.5 overflow-y-auto pr-2"
           >
             {job.points.map((point) => (
               <li
                 key={point}
-                className="flex gap-3 text-sm leading-relaxed text-white/80"
+                className="flex gap-2.5 text-[13px] leading-snug text-white/75"
               >
                 <span className="mt-0.5 shrink-0 text-cyan">▹</span>
                 <span>{point}</span>
@@ -252,24 +249,24 @@ export default function SectionOverlays() {
       {/* ============ 03 // PROJECTS ============ */}
       <div className="absolute left-8 top-28 lg:left-16">
         <div ref={projectsRef} style={HIDDEN}>
-          <Kicker>03 // Some things I&apos;ve built</Kicker>
+          <Kicker>03 // Built</Kicker>
           <h2
-            className="mt-2 font-display text-[34px] font-bold text-star"
+            className="mt-2 font-display text-[28px] font-bold text-star"
             style={{ textShadow: "0 0 28px rgba(124,58,237,0.4)" }}
           >
             Projects in orbit
           </h2>
-          <p className="mt-3 animate-blink font-mono text-xs tracking-[0.2em] text-hud">
-            ▸ CLICK A CARD TO INSPECT
+          <p className="mt-2 animate-blink font-mono text-[10px] tracking-[0.2em] text-hud">
+            ▸ CLICK A CARD
           </p>
           <a
             href={ARCHIVE_URL}
             target="_blank"
             rel="noreferrer"
             data-cursor="hover"
-            className="pointer-events-auto mt-3 inline-block font-mono text-xs text-star/60 underline-offset-4 transition-colors hover:text-cyan hover:underline"
+            className="pointer-events-auto mt-2 inline-block font-mono text-[11px] text-star/60 underline-offset-4 transition-colors hover:text-cyan hover:underline"
           >
-            Explore the archive ↗
+            All repos on GitHub ↗
           </a>
         </div>
       </div>
@@ -305,34 +302,33 @@ export default function SectionOverlays() {
               "linear-gradient(150deg, rgba(14,20,42,0.94), rgba(6,8,20,0.94))",
             boxShadow:
               "0 0 40px rgba(5,8,20,0.7), 0 0 24px rgba(76,201,240,0.1), inset 0 1px 0 rgba(255,255,255,0.08)",
-            backdropFilter: "blur(18px)",
+            backdropFilter: "blur(8px)",
           }}
-          className="hud-corners pointer-events-auto mr-8 w-[460px] max-w-[calc(100vw-4rem)] rounded-2xl border border-hud/25 p-8 lg:mr-24"
+          className="hud-corners pointer-events-auto mr-8 w-[400px] max-w-[calc(100vw-4rem)] rounded-2xl border border-hud/25 p-6 lg:mr-24"
         >
-          <Kicker>04 // What&apos;s next</Kicker>
-          <h2 className="mt-2 font-display text-[34px] font-bold leading-[1.08] text-star">
-            Let&apos;s make something{" "}
+          <Kicker>04 // Contact</Kicker>
+          <h2 className="mt-2 font-display text-[28px] font-bold leading-[1.1] text-star">
+            Let&apos;s build something{" "}
             <span className="text-cyan">together</span>.
           </h2>
-          <p className="mt-4 text-[15px] leading-relaxed text-white/80">
+          <p className="mt-3 text-[14px] leading-relaxed text-white/75">
             {CONTACT_COPY}
           </p>
 
-          {/* No backend, no forms — straight to the inbox */}
           <a
             href={`mailto:${PROFILE.email}`}
             data-cursor="hover"
-            className="mt-7 block w-full rounded-full bg-gradient-to-r from-cyan to-nebula py-3.5 text-center font-display text-lg font-semibold tracking-wide text-space transition hover:brightness-110 active:scale-[0.98]"
+            className="mt-5 block w-full rounded-full bg-gradient-to-r from-cyan to-nebula py-3 text-center font-display text-base font-semibold tracking-wide text-space transition hover:brightness-110 active:scale-[0.98]"
           >
             {PROFILE.email} →
           </a>
-          <p className="mt-3 text-center font-mono text-[10px] uppercase tracking-[0.22em] text-white/40">
-            Opens your mail app — I reply within 24h
+          <p className="mt-2 text-center font-mono text-[10px] uppercase tracking-[0.22em] text-white/40">
+            Usually replies within a day
           </p>
 
-          <div className="hud-line mt-6" />
+          <div className="hud-line mt-5" />
 
-          <div className="mt-5 flex items-center justify-between">
+          <div className="mt-4 flex items-center justify-between">
             <div className="flex items-center gap-4">
               <a
                 href={PROFILE.socials.github}
@@ -373,12 +369,12 @@ export default function SectionOverlays() {
               </a>
             </div>
             <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">
-              GitHub · LinkedIn · Medium
+              GitHub · LinkedIn · Codolio
             </span>
           </div>
 
-          <p className="mt-5 font-mono text-[10px] tracking-[0.14em] text-white/25">
-            © 2026 ABHISHEK BADAR — BUILT WITH NEXT.JS + R3F
+          <p className="mt-4 font-mono text-[10px] tracking-[0.14em] text-white/25">
+            © 2026 ADITYA PRAKASH · NEXT.JS + R3F
           </p>
         </div>
       </div>

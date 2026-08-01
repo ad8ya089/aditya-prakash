@@ -141,18 +141,18 @@ void main() {
 /* Constants                                                           */
 /* ------------------------------------------------------------------ */
 
-const COMET_COUNT = 220;
+const COMET_COUNT = 90;
 const COMET_X = 45;
 const COMET_Y = 25;
 const COMET_Z_NEAR = 15;
 const COMET_Z_SPAN = 305; // z in [15, -290]
 
-const WARP_COUNT = 350;
+const WARP_COUNT = 140;
 const WARP_NEAR = 20;
 const WARP_SPAN = 140; // z in [camZ-20, camZ-160]
 
-const AST_COUNT = 130;
-const AST_STEP = 30; // instances tumbled per frame (round-robin)
+const AST_COUNT = 60;
+const AST_STEP = 20; // instances tumbled per frame (round-robin)
 
 /* ------------------------------------------------------------------ */
 
@@ -518,8 +518,8 @@ export default function SpaceEnvironment() {
       {/* Infinity layer: nebula skybox + far starfields, follow the camera */}
       <group ref={envGroup}>
         <mesh geometry={sky.geo} material={sky.mat} renderOrder={-1} />
-        <Stars radius={170} depth={60} count={4000} factor={3} saturation={0} fade speed={0.4} />
-        <Stars radius={300} depth={60} count={2500} factor={5} saturation={0} fade speed={0.4} />
+        <Stars radius={170} depth={60} count={1600} factor={3} saturation={0} fade speed={0.35} />
+        <Stars radius={300} depth={60} count={900} factor={5} saturation={0} fade speed={0.35} />
       </group>
 
       {/* Comet streaks / warp lines / asteroid fields */}
@@ -529,19 +529,19 @@ export default function SpaceEnvironment() {
 
       {/* Ambient sparkle clusters */}
       <Sparkles
-        count={60}
+        count={28}
         scale={[14, 8, 6]}
         position={[0, 0, -2]}
         size={2.5}
-        speed={0.3}
+        speed={0.25}
         color="#7df9ff"
       />
       <Sparkles
-        count={80}
+        count={36}
         scale={[24, 12, 30]}
         position={[SKILLS_CENTER.x, SKILLS_CENTER.y, SKILLS_CENTER.z]}
         size={3}
-        speed={0.3}
+        speed={0.25}
         color="#a78bfa"
       />
     </group>

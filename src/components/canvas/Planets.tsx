@@ -436,7 +436,7 @@ function AboutPlanet() {
   const atmoMat = useMemo(() => createAtmosphereMaterial("#5da9ff", 1.15), []);
 
   const belt = useMemo(() => {
-    const count = 600;
+    const count = 280;
     const arr = new Float32Array(count * 3);
     const inner = ABOUT_PLANET.radius * 1.35;
     const outer = ABOUT_PLANET.radius * 1.9;
