@@ -41,7 +41,7 @@ export default function Navbar() {
     >
       <div
         ref={barRef}
-        className="relative flex h-20 w-full items-center justify-between px-8 transition-[background,box-shadow] duration-500 lg:px-14"
+        className="relative flex h-16 w-full items-center justify-between px-6 transition-[background,box-shadow,backdrop-filter] duration-500 ease-out lg:h-[4.5rem] lg:px-12"
       >
         {/* Logo */}
         <button
@@ -51,8 +51,8 @@ export default function Navbar() {
           className="pointer-events-auto"
           aria-label="Back to top"
         >
-          <span className="font-display text-2xl font-bold leading-none text-star">
-            ab<span className="text-cyan">.</span>
+          <span className="font-display text-lg font-semibold tracking-tight text-star lg:text-xl">
+            Aditya Prakash
           </span>
         </button>
 
